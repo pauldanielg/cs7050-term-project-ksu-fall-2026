@@ -1,0 +1,5 @@
+tier,n,first_try,after_retry,exec_error_rate,avg_secs
+1-simple,6,1.0,1.0,0.0,105.77
+2-aggregation,6,0.833,0.833,0.0,108.088
+3-join,7,0.857,0.857,0.0,111.169
+4-multistep,6,0.167,0.333,0.333,166.423

@@ -1,0 +1,106 @@
+{
+  "zero-shot": {
+    "n": 500,
+    "exact_match": 0.024,
+    "token_f1": 0.7675214646667595,
+    "clause_agreement": 0.9830909090909101
+  },
+  "zero-shot_samples": [
+    {
+      "pred": "select ordinary_value from table_name_64 where russian = '\u0443\u043d\u0446\u0438\u044f'",
+      "gold": "SELECT ordinary_value FROM table_name_64 WHERE russian = \"\u0443\u043d\u0446\u0438\u044f\""
+    },
+    {
+      "pred": "select candidates from table_2668378_5 where incumbent = 'john boyle'",
+      "gold": "SELECT candidates FROM table_2668378_5 WHERE incumbent = \"John Boyle\""
+    },
+    {
+      "pred": "select count(*) from table_28298589_2 where time = '3:30pm' and visiting_team = 'coastal carolina'",
+      "gold": "SELECT COUNT(site) FROM table_28298589_2 WHERE time = \"3:30pm\" AND visiting_team = \"Coastal Carolina\""
+    },
+    {
+      "pred": "select visiting_team from table_name_10 where host_team = 'dallas cowboys'",
+      "gold": "SELECT visiting_team FROM table_name_10 WHERE host_team = \"dallas cowboys\""
+    },
+    {
+      "pred": "select sum(points_for) from table_name_36 where played_in = 'played_in_value'",
+      "gold": "SELECT points_for FROM table_name_36 WHERE played_in = \"total\""
+    },
+    {
+      "pred": "select area from table_2847477_2 where simplified = '\u7f57\u5c71\u53bf'",
+      "gold": "SELECT area FROM table_2847477_2 WHERE simplified = \"\u7f57\u5c71\u53bf\""
+    },
+    {
+      "pred": "select sum(rank) from table_name_72 where nationality = 'canada' and lane > 3",
+      "gold": "SELECT SUM(rank) FROM table_name_72 WHERE nationality = \"canada\" AND lane > 3"
+    },
+    {
+      "pred": "select score from table_name_20 where player = 'nick price'",
+      "gold": "SELECT score FROM table_name_20 WHERE player = \"nick price\""
+    },
+    {
+      "pred": "select muzzle_energy from table_name_40 where max_pressure = '40,000 psi'",
+      "gold": "SELECT muzzle_energy FROM table_name_40 WHERE max_pressure = \"40,000 psi\""
+    },
+    {
+      "pred": "select count(*) from table_2126093_3 where to_par < '1' and tournament = 'miyagi tv cup dunlop ladies open'",
+      "gold": "SELECT to_par FROM table_2126093_3 WHERE tournament = \"Miyagi TV Cup Dunlop Ladies Open\""
+    }
+  ],
+  "3-shot": {
+    "n": 500,
+    "exact_match": 0.506,
+    "token_f1": 0.8972877198963335,
+    "clause_agreement": 0.9843636363636374
+  },
+  "3-shot_samples": [
+    {
+      "pred": "select ordinary_value from table_name_64 where russian = \"\u0443\u043d\u0446\u0438\u044f\"",
+      "gold": "SELECT ordinary_value FROM table_name_64 WHERE russian = \"\u0443\u043d\u0446\u0438\u044f\""
+    },
+    {
+      "pred": "select candidates from table_2668378_5 where incumbent = \"john boyle\"",
+      "gold": "SELECT candidates FROM table_2668378_5 WHERE incumbent = \"John Boyle\""
+    },
+    {
+      "pred": "select count(*) from table_28298589_2 where time = \"3:30pm\" and visiting_team = \"coastal carolina\"",
+      "gold": "SELECT COUNT(site) FROM table_28298589_2 WHERE time = \"3:30pm\" AND visiting_team = \"Coastal Carolina\""
+    },
+    {
+      "pred": "select visiting_team from table_name_10 where host_team = \"dallas cowboys\"",
+      "gold": "SELECT visiting_team FROM table_name_10 WHERE host_team = \"dallas cowboys\""
+    },
+    {
+      "pred": "select sum(points_for) from table_name_36",
+      "gold": "SELECT points_for FROM table_name_36 WHERE played_in = \"total\""
+    },
+    {
+      "pred": "select area from table_2847477_2 where simplified = \"\u7f57\u5c71\u53bf\"",
+      "gold": "SELECT area FROM table_2847477_2 WHERE simplified = \"\u7f57\u5c71\u53bf\""
+    },
+    {
+      "pred": "select sum(rank) from table_name_72 where nationality = \"canada\" and lane > 3",
+      "gold": "SELECT SUM(rank) FROM table_name_72 WHERE nationality = \"canada\" AND lane > 3"
+    },
+    {
+      "pred": "select score from table_name_20 where player = \"nick price\"",
+      "gold": "SELECT score FROM table_name_20 WHERE player = \"nick price\""
+    },
+    {
+      "pred": "select muzzle_energy from table_name_40 where max_pressure = \"40,000 psi\"",
+      "gold": "SELECT muzzle_energy FROM table_name_40 WHERE max_pressure = \"40,000 psi\""
+    },
+    {
+      "pred": "select to_par from table_2126093_3 where tournament = \"miyagi tv cup dunlop ladies open\"",
+      "gold": "SELECT to_par FROM table_2126093_3 WHERE tournament = \"Miyagi TV Cup Dunlop Ladies Open\""
+    }
+  ],
+  "config": {
+    "netid": "pgunasin",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "n": 500,
+    "batch_size": 16,
+    "shots": 3,
+    "out": "results_baseline.json"
+  }
+}

@@ -1,0 +1,5 @@
+run,n,first_try,after_retry,exec_error_rate,avg_secs
+v1 dev (GPU),25,0.64,0.64,0.16,1.501
+v2 dev (CPU),25,0.72,0.76,0.08,122.395
+v1 held-out (CPU),10,0.4,0.4,0.2,95.952
+v2 held-out (CPU),10,0.6,0.6,0.2,142.776

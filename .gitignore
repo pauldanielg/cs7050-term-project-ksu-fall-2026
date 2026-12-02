@@ -1,0 +1,11 @@
+data/
+wheels/
+wheels_cpu/
+*.duckdb
+*.duckdb.wal
+*.whl
+*.gguf
+__pycache__/
+.ipynb_checkpoints/
+*.log
+nohup.out
