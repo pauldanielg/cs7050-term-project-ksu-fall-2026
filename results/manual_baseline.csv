@@ -1,0 +1,10 @@
+id,tier,attempt,secs,correct,error
+3,1-simple,1,0.0,False,True
+5,1-simple,1,0.0,False,False
+7,2-aggregation,1,0.0,False,False
+9,2-aggregation,1,0.0,False,False
+12,2-aggregation,1,0.0,False,False
+14,3-join,1,0.0,False,False
+18,3-join,1,0.0,False,False
+21,4-multistep,1,0.0,False,False
+24,4-multistep,1,0.0,False,False
